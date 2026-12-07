@@ -1,0 +1,20 @@
+{
+  "title": "مرحباً بعودتك",
+  "subtitle": "الوصول إلى لوحة التحكم اللوجستية العالمية الخاصة بك.",
+  "email": "البريد الإلكتروني للشركة",
+  "password": "كلمة المرور",
+  "placeholderEmail": "email@enterprise.com",
+  "forgot": "نسيت؟",
+  "remember": "تذكرني لمدة 30 يومًا",
+  "signIn": "تسجيل الدخول",
+  "signingIn": "جاري تسجيل الدخول...",
+  "noAccount": "ليس لديك حساب؟",
+  "createAccount": "إنشاء حساب",
+  "backToHome": "العودة للرئيسية",
+  "validation": {
+    "invalidEmail": "البريد الإلكتروني غير صالح",
+    "emailRequired": "البريد الإلكتروني مطلوب",
+    "passwordMin": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+    "passwordRequired": "كلمة المرور مطلوبة"
+  }
+}

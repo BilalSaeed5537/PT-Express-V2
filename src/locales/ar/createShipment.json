@@ -1,0 +1,162 @@
+{
+  "badge": "حجز فوري",
+  "title": "إنشاء",
+  "titleHighlight": "شحنة جديدة",
+  "description": "حلول شحن سريعة وموثوقة وآمنة لاحتياجات عملك",
+
+  "stepper": {
+    "sender": "المرسل",
+    "receiver": "المستلم",
+    "parcel": "الطرد",
+    "shipping": "الشحن",
+    "dropoff": "التسليم"
+  },
+
+  "sender": {
+    "title": "معلومات المرسل",
+    "subtitle": "أدخل تفاصيل المرسل",
+    "fullName": "الاسم الكامل",
+    "email": "البريد الإلكتروني",
+    "phone": "رقم الهاتف",
+    "country": "الدولة",
+    "city": "المدينة",
+    "address": "العنوان",
+    "placeholders": {
+      "fullName": "محمد أحمد",
+      "email": "mohammed@company.com",
+      "phone": "+966 XX XXX XXXX",
+      "city": "الرياض",
+      "address": "عنوان الشارع، رقم المبنى، الطابق"
+    }
+  },
+
+  "receiver": {
+    "title": "معلومات المستلم",
+    "subtitle": "أدخل تفاصيل المستلم",
+    "fullName": "الاسم الكامل",
+    "email": "البريد الإلكتروني",
+    "phone": "رقم الهاتف",
+    "country": "الدولة",
+    "city": "المدينة",
+    "state": "المنطقة/الإقليم",
+    "postalCode": "الرمز البريدي",
+    "address": "عنوان الشارع",
+    "deliveryNotes": "ملاحظات التوصيل",
+    "placeholders": {
+      "fullName": "فاطمة علي",
+      "email": "fatima@company.com",
+      "phone": "5X XXX XXXX",
+      "city": "الرياض",
+      "state": "منطقة الرياض",
+      "postalCode": "12345",
+      "address": "شارع الملك فهد، حي العليا",
+      "deliveryNotes": "أي تعليمات خاصة للتوصيل (اختياري)"
+    }
+  },
+
+  "parcel": {
+    "title": "تفاصيل الطرد",
+    "subtitle": "قدم معلومات الطرد والأبعاد",
+    "packageType": "نوع الطرد",
+    "weight": "الوزن (كجم)",
+    "length": "الطول (سم)",
+    "width": "العرض (سم)",
+    "height": "الارتفاع (سم)",
+    "contentsDescription": "وصف المحتويات",
+    "numberOfPieces": "عدد القطع",
+    "placeholders": {
+      "weight": "5.0",
+      "length": "30",
+      "width": "20",
+      "height": "15",
+      "contentsDescription": "صف محتويات الطرد الخاص بك",
+      "numberOfPieces": "1"
+    }
+  },
+
+  "shipping": {
+    "title": "خيارات الشحن",
+    "subtitle": "اختر أفضليات التوصيل وطريقة الدفع",
+    "deliverySpeed": "سرعة التوصيل",
+    "paymentType": "طريقة الدفع",
+    "codAmount": "مبلغ الدفع عند الاستلام (ريال)",
+    "placeholders": {
+      "codAmount": "أدخل المبلغ للتحصيل"
+    }
+  },
+
+  "dropoff": {
+    "title": "تفاصيل التسليم",
+    "subtitle": "اختر موقع وتاريخ التسليم",
+    "branch": "فرع التسليم",
+    "date": "تاريخ التسليم",
+    "placeholders": {
+      "branch": "اختر فرعاً"
+    }
+  },
+
+  "countries": {
+    "select": "اختر الدولة",
+    "SA": "المملكة العربية السعودية",
+    "AE": "الإمارات العربية المتحدة",
+    "KW": "الكويت",
+    "QA": "قطر",
+    "BH": "البحرين",
+    "OM": "عمان"
+  },
+
+  "serviceTypes": {
+    "express": "التوصيل السريع (1-2 يوم)",
+    "standard": "التوصيل القياسي (3-5 أيام)",
+    "economy": "التوصيل الاقتصادي (5-7 أيام)"
+  },
+
+  "packageTypes": {
+    "document": "مستند",
+    "box": "صندوق",
+    "other": "أخرى"
+  },
+
+  "deliverySpeeds": {
+    "standard": "قياسي (3-5 أيام)",
+    "express": "سريع (1-2 يوم)"
+  },
+
+  "paymentTypes": {
+    "prepaid": "مدفوع مسبقاً",
+    "cod": "الدفع عند الاستلام"
+  },
+
+  "branches": {
+    "select": "اختر فرعاً",
+    "riyadh_main": "الرياض - الفرع الرئيسي",
+    "riyadh_north": "الرياض - الفرع الشمالي",
+    "jeddah_main": "جدة - الفرع الرئيسي",
+    "dammam_main": "الدمام - الفرع الرئيسي"
+  },
+
+  "estimatedCost": {
+    "title": "التكلفة التقديرية",
+    "amount": "245.00 ريال",
+    "note": "سيتم احتساب التكلفة النهائية بناءً على الوزن الفعلي"
+  },
+
+  "buttons": {
+    "previous": "السابق",
+    "next": "التالي",
+    "submit": "إنشاء الشحنة",
+    "submitting": "جاري الإنشاء..."
+  },
+
+  "required": "*",
+
+  "success": {
+    "message": "تم إنشاء الشحنة بنجاح! الرقم المرجعي: {{referenceNumber}}"
+  },
+
+  "error": {
+    "title": "خطأ في إنشاء الشحنة",
+    "message": "فشل إنشاء الشحنة. يرجى المحاولة مرة أخرى.",
+    "invalidPhone": "يجب أن يكون رقم الهاتف 9 أرقام ويبدأ بـ 5 (مثال: 501234567)"
+  }
+}

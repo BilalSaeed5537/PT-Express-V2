@@ -1,0 +1,295 @@
+@import "tailwindcss";
+@import "./styles/motion.css";
+
+/* Akhbar MT Font Face */
+@font-face {
+ font-family: 'Akhbar MT';
+  src: url('/AkhbarMTRegular/AkhbarMTRegular.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-primary: #0ea5e9;
+  --color-background-light: #f9fafb;
+  --color-background-dark: #0f172a;
+  --color-surface-light: #ffffff;
+  --color-surface-dark: #1e293b;
+
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-family-arabic: "Akhbar MT", "Plus Jakarta Sans", "Noto Sans Arabic", sans-serif;
+
+  --radius-default: 0.75rem;
+
+  /* ── PT Express v2 palette (built around the brand sky-blue + slate dark) ── */
+  --color-brand-50: #f0f9ff;
+  --color-brand-100: #e0f2fe;
+  --color-brand-200: #bae6fd;
+  --color-brand-300: #7dd3fc;
+  --color-brand-400: #38bdf8;
+  --color-brand-500: #0ea5e9;
+  --color-brand-600: #0284c7;
+  --color-brand-700: #0369a1;
+  --color-brand-800: #075985;
+
+  --color-ink: #0f172a;        /* headings, dark surfaces */
+  --color-ink-2: #334155;      /* nav text */
+  --color-body: #475569;       /* paragraphs */
+  --color-mute: #64748b;       /* captions */
+  --color-line: #e2e8f0;       /* card outlines */
+  --color-line-2: #cbd5e1;     /* input borders */
+  --color-line-soft: #f1f5f9;  /* section dividers */
+  --color-paper: #f8fafc;      /* card fill */
+  --color-mist: #cbd5e1;       /* text on dark */
+  --color-night: #020617;      /* code blocks */
+  --color-ok: #15803d;
+  --color-ok-soft: #dcfce7;
+  --color-warn-soft: #fff7e6;
+  --color-bad-soft: #fdecec;
+
+  --ease-expo: cubic-bezier(.16, 1, .3, 1);
+  --ease-spring: cubic-bezier(.34, 1.56, .64, 1);
+
+  @keyframes shimmer {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(100%); }
+  }
+}
+
+/* Custom Utilities */
+@layer utilities {
+  .font-arabic {
+    font-family: var(--font-family-arabic);
+  }
+}
+
+/* Base Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body { 
+  font-family: "Inter", sans-serif;
+  color: rgb(15 23 42);
+}
+
+a, button {
+  cursor: pointer;
+}
+
+/* Apply Akhbar MT font for Arabic content */
+html[lang="ar"] body,
+html[dir="rtl"] body {
+  font-family: var(--font-family-arabic);
+}
+
+/* Override CSS variables in Arabic mode */
+html[lang="ar"],
+html[dir="rtl"] {
+  --font-display: "Akhbar MT", "Plus Jakarta Sans", sans-serif !important;
+  --font-sans: "Akhbar MT", "Inter", sans-serif !important;
+}
+
+/* Ensure proper font inheritance for Arabic - apply to all text elements */
+html[lang="ar"] *,
+html[dir="rtl"] * {
+  font-family: inherit;
+}
+
+/* Apply Akhbar MT to headings in Arabic mode - with high specificity */
+html[lang="ar"] h1,
+html[lang="ar"] h2,
+html[lang="ar"] h3,
+html[lang="ar"] h4,
+html[lang="ar"] h5,
+html[lang="ar"] h6,
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] h5,
+html[dir="rtl"] h6 {
+  font-family: var(--font-family-arabic) !important;
+  font-weight: bold !important;
+}
+
+/* Make all paragraphs bold in Arabic mode */
+html[lang="ar"] p,
+html[dir="rtl"] p {
+  font-weight: bold !important;
+}
+
+/* Force font-display class to use Arabic font */
+html[lang="ar"] .font-display,
+html[dir="rtl"] .font-display,
+html[lang="ar"] h1.font-display,
+html[lang="ar"] h2.font-display,
+html[lang="ar"] h3.font-display,
+html[dir="rtl"] h1.font-display,
+html[dir="rtl"] h2.font-display,
+html[dir="rtl"] h3.font-display {
+  font-family: var(--font-family-arabic) !important;
+}
+
+/* Material Symbols Outlined Configuration - Must override Arabic font */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined' !important;
+  font-weight: normal !important;
+  font-style: normal !important;
+  font-size: 24px !important;
+  line-height: 1 !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  display: inline-block !important;
+  white-space: nowrap !important;
+  word-wrap: normal !important;
+  direction: ltr !important;
+  font-feature-settings: 'liga' !important;
+  -webkit-font-feature-settings: 'liga' !important;
+  -webkit-font-smoothing: antialiased !important;
+  -moz-osx-font-smoothing: grayscale !important;
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24 !important;
+  font-variant: normal !important;
+  text-rendering: optimizeLegibility !important;
+  speak: none;
+  user-select: none;
+  overflow: visible !important;
+}
+
+/* Force font application - ensure no other styles override */
+.material-symbols-outlined,
+.material-symbols-outlined *,
+span.material-symbols-outlined,
+button .material-symbols-outlined,
+a .material-symbols-outlined,
+div .material-symbols-outlined {
+  font-family: 'Material Symbols Outlined' !important;
+  font-feature-settings: 'liga' !important;
+  -webkit-font-feature-settings: 'liga' !important;
+}
+
+/* Ensure icons render correctly even in RTL */
+html[dir="rtl"] .material-symbols-outlined,
+html[lang="ar"] .material-symbols-outlined {
+  direction: ltr;
+  font-family: 'Material Symbols Outlined' !important;
+}
+
+/* Ensure icons can be sized with Tailwind classes */
+.material-symbols-outlined.text-xs { font-size: 0.75rem !important; }
+.material-symbols-outlined.text-sm { font-size: 0.875rem !important; }
+.material-symbols-outlined.text-base { font-size: 1rem !important; }
+.material-symbols-outlined.text-lg { font-size: 1.125rem !important; }
+.material-symbols-outlined.text-xl { font-size: 1.25rem !important; }
+.material-symbols-outlined.text-2xl { font-size: 1.5rem !important; }
+.material-symbols-outlined.text-3xl { font-size: 1.875rem !important; }
+.material-symbols-outlined.text-4xl { font-size: 2.25rem !important; }
+.material-symbols-outlined.text-5xl { font-size: 3rem !important; }
+.material-symbols-outlined.text-6xl { font-size: 3.75rem !important; }
+
+@utility glass-nav {
+  backdrop-filter: blur(12px);
+  background-color: rgba(15, 23, 42, 0.8);
+}
+
+/* @utility hero-gradient {
+  background: linear-gradient(
+      rgba(255, 255, 255, 0.4),
+      rgba(255, 255, 255, 0.6)
+    ),
+    url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+} */
+
+@utility hero-gradient {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.7)
+    ),
+    url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+
+@utility map-pattern {
+  background-image: radial-gradient(
+    circle at 2px 2px,
+    rgba(14, 165, 233, 0.1) 1px,
+    transparent 0
+  );
+  background-size: 24px 24px;
+}
+
+@utility input-focus-effect {
+  &:focus {
+    box-shadow: 0 0 0 2px rgba(14, 165, 233, 0.2);
+    border-color: #0ea5e9;
+  }
+}
+
+@utility hero-pattern {
+  background-color: #0f172a;
+  background-image: radial-gradient(
+    circle at 2px 2px,
+    rgba(14, 165, 233, 0.05) 1px,
+    transparent 0
+  );
+  background-size: 32px 32px;
+}
+
+@utility shadow-blue-glow {
+  box-shadow: 0 0 8px 2px rgba(14, 165, 233, 0.4);
+}
+
+@utility step-active {
+  background-color: var(--color-primary);
+  color: white;
+}
+@utility step-inactive {
+  background-color: #e5e7eb;
+  color: #9ca3af;
+}
+@utility line-active {
+  background-color: var(--color-primary);
+}
+@utility line-inactive {
+  background-color: #e5e7eb;
+}
+
+@utility hero-contact {
+  background: linear-gradient(rgba(15, 23, 42, 0.5), rgba(15, 23, 42, 0.7)),
+    url("https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80");
+  background-size: cover;
+  background-position: center;
+}
+
+@utility floating-label-group {
+  position: relative;
+}
+
+@utility accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+
+@utility accordion-item {
+  &:focus-within .accordion-content {
+    max-height: 200px;
+  }
+  &:focus-within .accordion-icon {
+    transform: rotate(180deg);
+  }
+}
+@utility hero-tracking {
+  background: linear-gradient(rgba(15, 23, 42, 0.5), rgba(15, 23, 42, 0.7)),
+    url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80");
+  background-size: cover;
+  background-position: center;
+}

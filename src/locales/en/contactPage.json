@@ -1,0 +1,75 @@
+{
+  "title": "Connect with Our Network",
+  "subtitle": "Global solutions architected for the evolution of your logistics operations.",
+  "supportInfrastructure": "Support Infrastructure",
+  "sendUsAMessage": "Send Us a Message",
+  "sending": "Sending...",
+  "messageSentTitle": "Message Sent Successfully!",
+  "messageSentDesc": "Thank you for contacting us. We have received your message and our team will get back to you within 24-48 hours.",
+  "messageSentSuccessToast": "Message sent successfully!",
+  "messageSentErrorToast": "Failed to send message. Please try again.",
+  "contactForm": {
+    "name": "Full Name",
+    "email": "Corporate Email",
+    "phone": "Contact Number",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send Message",
+    "selectInquiry": "Select Inquiry Type",
+    "inquiries": {
+      "sales": "Sales & Partnerships",
+      "tracking": "Shipping & Tracking Support",
+      "technical": "Technical API Integration",
+      "billing": "Billing & Finance"
+    }
+  },
+  "corporateHQ": "Corporate Headquarters",
+  "hqAddr": "PT. Express Tower, Al Olaya, Riyadh, Saudi Arabia",
+  "hqPhone": "+966 11 000 0000",
+  "hqEmail": "solutions@pt-express.com",
+  "availableHours": "Available 09:00 - 18:00 AST",
+  "support": "Enterprise Support",
+  "supportDesc": "Immediate assistance for live shipments and active manifests.",
+  "globalPartnerships": "Global Partnerships",
+  "partnershipsDesc": "For detailed documentation and partnership inquiries.",
+  "knowledgeBase": "Knowledge Base",
+  "faqs": "Frequently Asked Questions",
+  "shippingLogistics": "Shipping & Logistics",
+  "faqItems": [
+    {
+      "question": "What is the standard lead time for international air freight?",
+      "answer": "Depending on the destination hub, international air freight typically takes 3-5 business days. We offer priority express tiers for 24-48 hour delivery in major global corridors."
+    },
+    {
+      "question": "How can I track my shipment?",
+      "answer": "You can use our real-time tracking tool on the homepage or in your client dashboard using your unique PTX reference number."
+    },
+    {
+      "question": "What documents are required for international shipping?",
+      "answer": "Requirements vary by country, but typically include a Commercial Invoice, Packing List, and Bill of Lading. Our agents will guide you through specific regional requirements."
+    },
+    {
+      "question": "Do you offer insurance for high-value cargo?",
+      "answer": "Yes, we provide comprehensive cargo insurance options covering a wide range of goods against transit-related risks."
+    },
+    {
+      "question": "How do I request a custom shipping quote?",
+      "answer": "You can submit a request through our Quote Builder on the homepage, or contact our sales team directly for large-scale enterprise solutions."
+    }
+  ],
+  "trackingSection": {
+    "badge": "Real-Time Intelligence",
+    "title": "Track Your Shipments",
+    "desc": "Instantly monitor the movement of your cargo through our global terminal network.",
+    "placeholder": "Enter Reference Number..."
+  },
+  "appSection": {
+    "badge": "On the Go",
+    "title": "Logistics in Your Pocket",
+    "desc": "Manage manifests, approve quotes, and receive instant delivery alerts via our native app.",
+    "downloadOn": "Download on the",
+    "appStore": "App Store",
+    "getItOn": "Get it on",
+    "googlePlay": "Google Play"
+  }
+}

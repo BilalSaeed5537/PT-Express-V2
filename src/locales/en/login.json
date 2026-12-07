@@ -1,0 +1,20 @@
+{
+  "title": "Welcome Back",
+  "subtitle": "Access your global logistics dashboard.",
+  "email": "Corporate Email",
+  "password": "Password",
+  "placeholderEmail": "email@enterprise.com",
+  "forgot": "Forgot?",
+  "remember": "Remember for 30 days",
+  "signIn": "Sign In",
+  "signingIn": "Signing In...",
+  "noAccount": "Don't have an account?",
+  "createAccount": "Create Account",
+  "backToHome": "Back to Home",
+  "validation": {
+    "invalidEmail": "Invalid email address",
+    "emailRequired": "Email is required",
+    "passwordMin": "Password must be at least 8 characters",
+    "passwordRequired": "Password is required"
+  }
+}

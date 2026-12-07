@@ -1,0 +1,519 @@
+{
+  "_note": "Homepage copy. Numbers marked as placeholders (stats, plans, testimonials) are for layout only — replace them with PT Express's real figures before launch.",
+  "hero": {
+    "titleWords": "Ship smarter across the Kingdom.",
+    "titleAccent": "Fast. Tracked. Delivered.",
+    "description": "Get instant quotes, book shipments in minutes and follow every parcel from pickup to doorstep — all with PT Express.",
+    "signup": {
+      "phoneTitle": "Sign up with your mobile number",
+      "phonePlaceholder": "5X XXX XXXX",
+      "start": "Get started",
+      "or": "OR",
+      "withEmail": "Continue with email",
+      "emailTitle": "Continue with email",
+      "emailPlaceholder": "you@company.com",
+      "withPhone": "Use mobile number instead",
+      "agreeStart": "By continuing you agree to the",
+      "terms": "Terms",
+      "and": "and",
+      "privacy": "Privacy policy"
+    },
+    "salesQuestion": "Shipping at high volume?",
+    "salesCta": "Talk to Sales"
+  },
+  "quote": {
+    "title": "Instant quote",
+    "subtitle": "Live prices from PT Express",
+    "live": "Live",
+    "from": "From",
+    "to": "To",
+    "swap": "Swap cities",
+    "cityPlaceholder": "Search city or region",
+    "cityHint": "Type at least 2 letters",
+    "cityNone": "No matching city",
+    "weight": "Weight",
+    "kg": "kg",
+    "package": "Package",
+    "packages": {
+      "custom-box": "Custom box",
+      "palette-standard": "Standard pallet",
+      "palette-euro": "Euro pallet"
+    },
+    "prompt": "Choose cities and weight, then get your price",
+    "calculating": "Calculating your price…",
+    "resultHead": "Your PT Express quote",
+    "compare": "Get my price",
+    "rows": {
+      "total": "PT Express delivery",
+      "totalEta": "Door-to-door · fully tracked",
+      "base": "Base cost",
+      "baseEta": "Weight & package type",
+      "additional": "Additional cost",
+      "additionalEta": "Distance & handling",
+      "tracking": "Live tracking & updates",
+      "trackingEta": "Included with every shipment",
+      "included": "Included"
+    },
+    "best": "Best price",
+    "limit": "You reached today's limit — create a free account to see more",
+    "createAccount": "Create free account",
+    "error": "Couldn't load the price, try again",
+    "retry": "Try again",
+    "none": "No price available for this route",
+    "shipNow": "Ship now",
+    "sar": "SAR"
+  },
+  "trust": {
+    "title": "Trusted by growing businesses across Saudi Arabia",
+    "items": ["E-commerce", "Retail", "Healthcare", "Electronics", "Automotive", "Food & beverage", "Fashion", "Construction", "Pharmaceuticals", "Industrial", "Furniture", "Cosmetics"]
+  },
+  "features": {
+    "eyebrow": "Features",
+    "title": "Everything your business needs to move",
+    "items": [
+      {
+        "tab": "Road freight",
+        "title": "Every city in the Kingdom, one partner",
+        "text": "From Riyadh to Jeddah and beyond — full and part truckloads with scheduled pickups and live status at every stop.",
+        "cta": "Explore road freight",
+        "chipLabel": "Riyadh → Jeddah",
+        "chipValue": "Next day"
+      },
+      {
+        "tab": "Express parcels",
+        "title": "Same-day speed for urgent parcels",
+        "text": "Priority handling and express routes for documents and parcels that simply cannot wait.",
+        "cta": "Explore express",
+        "chipLabel": "Delivery window",
+        "chipValue": "Same day"
+      },
+      {
+        "tab": "Warehousing",
+        "title": "Store, pick and pack — we handle it",
+        "text": "Secure storage across our hubs in Riyadh, Jeddah, Dammam and Madinah, ready to ship the moment an order lands.",
+        "cta": "Explore warehousing",
+        "chipLabel": "Regional hubs",
+        "chipValue": "4 cities"
+      },
+      {
+        "tab": "Live tracking",
+        "title": "Know where every shipment is, always",
+        "text": "Track by reference number (SHP-…) and follow each milestone from pickup to proof of delivery.",
+        "cta": "Track a shipment",
+        "chipLabel": "SHP-F25E3179",
+        "chipValue": "Out for delivery"
+      }
+    ],
+    "prev": "Previous",
+    "next": "Next"
+  },
+  "how": {
+    "eyebrow": "How does PT Express work?",
+    "title": "Start shipping, step by step.",
+    "steps": [
+      { "title": "Create your account", "text": "Sign up in minutes and add your business details." },
+      { "title": "Get an instant quote", "text": "Enter weight, package type and destination to see your price." },
+      { "title": "Book your shipment", "text": "Add sender and receiver details and confirm the booking." },
+      { "title": "We pick it up", "text": "Our team collects the shipment from your door or warehouse." },
+      { "title": "Track in real time", "text": "Follow every milestone with your SHP reference number." },
+      { "title": "Delivered & confirmed", "text": "Get delivery confirmation and keep a full shipment history." }
+    ],
+    "cta": "See how it works"
+  },
+  "demos": {
+    "eyebrow": "Live demos",
+    "title": "Experience the platform through live demos",
+    "subtitle": "See exactly what you and your customers will use every day.",
+    "tabs": [
+      {
+        "tab": "Customer dashboard",
+        "url": "pt-express / profile",
+        "title": "Every shipment, one screen",
+        "text": "See active shipments, deliveries and spend at a glance — and jump into any order in one click."
+      },
+      {
+        "tab": "Live tracking",
+        "url": "pt-express / tracking / SHP-F25E3179",
+        "title": "Tracking your customers can trust",
+        "text": "A clear timeline from pickup to delivery, with every scan and location update in one place."
+      },
+      {
+        "tab": "Shipment booking",
+        "url": "pt-express / create-shipment",
+        "title": "Book a shipment in under a minute",
+        "text": "Sender, receiver and package details in one simple flow — with the price shown before you confirm."
+      }
+    ],
+    "cta": "Book a demo",
+    "mock": {
+      "operations": "Operations",
+      "live": "Live",
+      "today": "Today",
+      "d7": "7d",
+      "d30": "30d",
+      "active": "Active shipments",
+      "activeTrend": "vs yesterday",
+      "delivered": "Delivered today",
+      "deliveredRate": "on time",
+      "spend": "Shipping spend",
+      "attention": "Need attention",
+      "attentionText": "Receiver details to confirm",
+      "review": "Review",
+      "pipeline": "Shipment status",
+      "created": "Created",
+      "pickedUp": "Picked up",
+      "inTransit": "In transit",
+      "outForDelivery": "Out for delivery",
+      "deliveredShort": "Delivered",
+      "onTime": "On-time by hub",
+      "recent": "Recent shipments",
+      "viewAll": "View all",
+      "trackTitle": "Shipment SHP-F25E3179",
+      "eta": "Estimated delivery",
+      "etaValue": "Today, 4 – 6 PM",
+      "origin": "Origin",
+      "destination": "Destination",
+      "service": "Service",
+      "serviceValue": "Express",
+      "history": "Tracking history",
+      "ev1": "Out for delivery",
+      "ev1Place": "Jeddah, Al Rawdah",
+      "ev2": "Arrived at Jeddah terminal",
+      "ev2Place": "Jeddah Terminal",
+      "ev3": "Departed Riyadh hub",
+      "ev3Place": "Riyadh Central Hub",
+      "ev4": "Picked up from sender",
+      "ev4Place": "Riyadh, Al Olaya",
+      "bookTitle": "Create shipment",
+      "sender": "Sender",
+      "receiver": "Receiver",
+      "senderName": "Al Noor Trading",
+      "senderCity": "Riyadh · Al Olaya",
+      "receiverName": "Sara Ahmed",
+      "receiverCity": "Jeddah · Al Rawdah",
+      "packageType": "Package type",
+      "weightLabel": "Weight",
+      "summary": "Price summary",
+      "base": "Base cost",
+      "additional": "Additional cost",
+      "total": "Total",
+      "confirm": "Confirm booking"
+    },
+    "connect": {
+      "eyebrow": "Ship your way",
+      "title": "Book from the web, your phone or your own system.",
+      "text": "Create shipments in the PT Express portal, upload them in bulk, or connect your platform through our API — all from one account.",
+      "cta": "Get started",
+      "channels": ["Web portal", "Mobile", "REST API", "Excel / CSV"],
+      "ownTitle": "Have your own system?",
+      "ownText": "Talk to our team about the API integration options that fit your company's workflow.",
+      "ownCta": "Talk to us about integration"
+    }
+  },
+  "strengths": {
+    "eyebrow": "Why PT Express",
+    "title": "Our core strengths",
+    "items": [
+      { "pre": "", "count": 4, "post": "", "label": "Regional hubs" },
+      { "pre": "+", "count": 50, "post": "", "label": "Cities covered" },
+      { "pre": "", "count": 24, "post": "/7", "label": "Customer support" },
+      { "pre": "", "count": 99, "post": "%", "label": "On-time delivery" },
+      { "pre": "<", "count": 5, "post": " min", "label": "To book a shipment" },
+      { "pre": "", "count": 0, "post": "", "label": "Long-term contracts needed" }
+    ]
+  },
+  "network": {
+    "eyebrow": "Delivery network",
+    "title": "Deliver anywhere across the Kingdom",
+    "text": "Hubs in Riyadh, Jeddah, Dammam and Madinah connect every major city — and the towns in between.",
+    "hub": "Hub",
+    "more": "+ more cities every month"
+  },
+  "savings": {
+    "eyebrow": "Plans & savings",
+    "title": "How much could you save?",
+    "text": "Slide to your monthly shipments — we'll show what each plan costs and which one saves you the most.",
+    "perMonth": "Shipments per month",
+    "unit": "shipments / month",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "discount": "−15%",
+    "switchTo": "Switch to {{plan}} and save",
+    "perYear": "SAR a year",
+    "saveSub": "That's {{m}} SAR less every month than {{b}}.",
+    "saveSubZero": "At this volume, every plan costs about the same.",
+    "saveSubBasic": "{{plan}} is the best fit at this volume.",
+    "sarMo": "SAR/mo",
+    "subscription": "Subscription",
+    "free": "Free",
+    "pickups": "Pickups",
+    "best": "Best for you",
+    "cta": "Start with {{plan}}",
+    "plans": [
+      { "name": "Starter", "pickups": "On request" },
+      { "name": "Business", "pickups": "Daily" },
+      { "name": "Enterprise", "pickups": "Scheduled + priority" }
+    ]
+  },
+  "pricing": {
+    "eyebrow": "Pricing",
+    "title": "Plans that grow with your business",
+    "text": "Start shipping today and upgrade as your volumes grow.",
+    "monthly": "Monthly",
+    "yearly": "Yearly",
+    "discount": "−15%",
+    "perMonth": "SAR / month",
+    "popular": "Most popular",
+    "plans": [
+      {
+        "name": "Starter",
+        "desc": "Pay as you go — perfect for getting started",
+        "noteM": "No subscription",
+        "noteY": "No subscription",
+        "features": ["Instant online quotes", "Standard delivery rates", "Live shipment tracking", "Email support"],
+        "cta": "Start free"
+      },
+      {
+        "name": "Business",
+        "desc": "For growing businesses",
+        "noteM": "or 212 SAR / month billed yearly",
+        "noteY": "Billed yearly · 2,544 SAR / year",
+        "features": ["Discounted rates", "Daily scheduled pickups", "Shipment history & reports", "Priority support"],
+        "cta": "Choose Business"
+      },
+      {
+        "name": "Enterprise",
+        "desc": "For high-volume shippers",
+        "noteM": "or 424 SAR / month billed yearly",
+        "noteY": "Billed yearly · 5,088 SAR / year",
+        "features": ["Best volume rates", "Dedicated account manager", "Warehousing & fulfillment", "API access 🚀"],
+        "cta": "Choose Enterprise"
+      }
+    ],
+    "custom": {
+      "badge": "Large businesses",
+      "title": "Need a custom setup?",
+      "text": "Freight, warehousing and contract logistics tailored to your operation, with a dedicated team.",
+      "cta": "Talk to Sales",
+      "quote": "Request a custom quote"
+    }
+  },
+  "platform": {
+    "eyebrow": "The PT Express platform",
+    "title": "Much more than shipping.",
+    "text": "PT Express brings together everything that happens after you hand over a shipment — so you can run delivery, storage and freight from one place.",
+    "chips": ["Road freight", "Express", "Air freight", "Ocean freight", "Warehousing", "Tracking"],
+    "tabs": [
+      {
+        "tab": "Domestic logistics",
+        "title": "Ship anywhere in the Kingdom",
+        "text": "Every delivery option your business needs, from small parcels to full truckloads.",
+        "cards": [
+          { "title": "Road freight", "text": "Full and part truckloads between cities" },
+          { "title": "Express delivery", "text": "Priority routes for urgent shipments" },
+          { "title": "Last-mile delivery", "text": "Reliable doorstep delivery in every city" },
+          { "title": "Scheduled pickups", "text": "Collection from your door or warehouse" }
+        ],
+        "cta": "Get an instant quote"
+      },
+      {
+        "tab": "Global freight",
+        "title": "Move cargo beyond borders",
+        "text": "Air and ocean freight with customs support, handled end to end.",
+        "cards": [
+          { "title": "Air freight", "text": "Fast international cargo for time-critical goods" },
+          { "title": "Ocean freight", "text": "Cost-effective FCL and LCL container shipping" },
+          { "title": "Customs clearance", "text": "Documents and clearance guidance" },
+          { "title": "Door-to-door", "text": "From the origin warehouse to final delivery" }
+        ],
+        "cta": "Talk to our freight team"
+      },
+      {
+        "tab": "Warehousing",
+        "title": "Storage that ships itself",
+        "text": "Keep stock in PT Express hubs and we handle every order you receive.",
+        "cards": [
+          { "title": "Secure storage", "text": "Monitored hubs in four major cities" },
+          { "title": "Pick & pack", "text": "Orders prepared and packed the same day" },
+          { "title": "Inventory control", "text": "Accurate stock levels at all times" },
+          { "title": "Returns handling", "text": "Returns received, checked and restocked" }
+        ],
+        "cta": "Explore warehousing"
+      },
+      {
+        "tab": "Business tools",
+        "title": "Run logistics from one dashboard",
+        "text": "Quotes, bookings, tracking and history — all in your PT Express account.",
+        "cards": [
+          { "title": "Instant quotes", "text": "Prices in seconds, before you book" },
+          { "title": "Online booking", "text": "Create shipments in under a minute" },
+          { "title": "Live tracking", "text": "Every milestone with your SHP number" },
+          { "title": "Shipment history", "text": "Every past shipment in one place" }
+        ],
+        "cta": "Create your account"
+      }
+    ]
+  },
+  "smart": {
+    "eyebrow": "Smart features",
+    "title": "Smarter shipping, built in",
+    "address": {
+      "label": "Address accuracy",
+      "title": "Fewer failed deliveries, starting at booking",
+      "text": "PT Express checks receiver details before a shipment is created, so problems are fixed early instead of on the doorstep.",
+      "points": ["Flags incomplete addresses", "Validates Saudi mobile numbers", "Suggests the right district"],
+      "cta": "Learn more",
+      "field": "Delivery address",
+      "value": "Riyadh · Al Olaya",
+      "suggest": "Did you mean Al Olaya district?",
+      "verified": "Address verified",
+      "phoneOk": "Mobile number valid"
+    },
+    "insights": {
+      "label": "Shipping insights",
+      "title": "Know what works, city by city",
+      "text": "See delivery speed, success rates and costs for every route — and plan your next shipments with confidence.",
+      "points": ["Delivery performance by city", "Cost per shipment trends", "Exception alerts"],
+      "cta": "Learn more",
+      "rate": "Delivery success rate",
+      "topCity": "Top city",
+      "topCityValue": "Riyadh",
+      "bestRoute": "Fastest route this week",
+      "bestRouteValue": "Riyadh → Dammam"
+    }
+  },
+  "solutions": {
+    "eyebrow": "Solutions",
+    "title": "Freight, warehousing and delivery services",
+    "text": "Everything you need from the first pickup to the final signature.",
+    "rows": [
+      {
+        "badge": "Freight & domestic shipping",
+        "title": "Nationwide delivery you can count on",
+        "text": "Road, air and ocean freight with live tracking and dedicated support on every shipment.",
+        "points": ["Coverage across every region of the Kingdom", "Instant online quotes", "Scheduled and on-demand pickups", "Live tracking with SHP reference numbers", "Delivery confirmation on every order"],
+        "cta": "Explore shipping"
+      },
+      {
+        "badge": "Warehousing",
+        "title": "We store, pack and ship for you",
+        "text": "Send your stock to PT Express hubs and we handle every order you receive.",
+        "points": ["Secure, flexible storage", "Same-day pick & pack", "Accurate inventory levels", "Returns received and restocked"],
+        "cta": "Explore warehousing"
+      }
+    ],
+    "cards": [
+      { "label": "Last-mile", "title": "Same-day across the city", "text": "Fast local delivery to one or many addresses, with clear pricing.", "cta": "Learn more" },
+      { "label": "Air freight", "title": "When every hour counts", "text": "Time-critical cargo on the fastest available routes.", "cta": "Learn more" },
+      { "label": "Ocean freight", "title": "Containers, handled", "text": "FCL and LCL shipping with customs support at both ends.", "cta": "Learn more" },
+      { "label": "Corporate logistics", "title": "Built for enterprise scale", "text": "Contract logistics with a dedicated account team.", "cta": "Learn more" }
+    ]
+  },
+  "ecosystem": {
+    "eyebrow": "Ecosystem",
+    "title": "Connect PT Express to the way you already work",
+    "text": "Book from the portal, upload in bulk or connect your systems — and keep your order and shipping data in sync.",
+    "row1": ["Web portal", "Mobile", "REST API", "Webhooks", "Excel / CSV", "E-commerce stores"],
+    "row2": ["ERP", "Accounting", "Warehouse systems", "POS", "CRM", "Email alerts", "SMS updates"]
+  },
+  "developers": {
+    "eyebrow": "Developers",
+    "title": "A shipping API built for developers",
+    "text": "Get quotes, create shipments and track deliveries straight from your own systems.",
+    "cta": "Request API access",
+    "file": "get-quote.sh",
+    "cards": [
+      { "title": "API reference", "text": "Endpoints for quotes, shipments and tracking." },
+      { "title": "Webhooks", "text": "Real-time notifications for every shipment event." },
+      { "title": "Integrations", "text": "Connect your ERP, store or warehouse system." }
+    ]
+  },
+  "audience": {
+    "eyebrow": "Who it's for",
+    "title": "Which businesses can benefit?",
+    "text": "Whether you sell online, run retail branches or move containers, PT Express brings all your shipments together in one place.",
+    "recommended": "Recommended",
+    "outcomes": "Outcomes",
+    "items": [
+      {
+        "tab": "Online stores",
+        "title": "Growing online stores",
+        "text": "Ship your first order in minutes with no contracts, and pay only for what you ship.",
+        "chips": ["Express delivery", "Live tracking", "Instant quotes"],
+        "outcomes": ["Lower delivery costs", "Happier customers"]
+      },
+      {
+        "tab": "Retail & SMEs",
+        "title": "Shops, branches and SMEs",
+        "text": "Restock branches and deliver to customers with scheduled pickups and clear pricing.",
+        "chips": ["Road freight", "Scheduled pickups", "Shipment history"],
+        "outcomes": ["Predictable costs", "Less admin work"]
+      },
+      {
+        "tab": "Corporates",
+        "title": "Corporates and enterprises",
+        "text": "Contract logistics, warehousing and a dedicated team for high-volume operations.",
+        "chips": ["Warehousing", "Account manager", "API access"],
+        "outcomes": ["One partner for everything", "Full visibility"]
+      },
+      {
+        "tab": "Importers & exporters",
+        "title": "Importers and exporters",
+        "text": "Air and ocean freight with customs support, connected to domestic delivery.",
+        "chips": ["Air freight", "Ocean freight", "Customs clearance"],
+        "outcomes": ["Faster clearance", "Door-to-door delivery"]
+      }
+    ]
+  },
+  "testimonials": {
+    "_note": "Sample testimonials for layout only — replace with real PT Express customer quotes.",
+    "eyebrow": "Customer stories",
+    "title": "Voices of our customers",
+    "prev": "Previous",
+    "next": "Next",
+    "items": [
+      { "quote": "PT Express gave us one clear view of all our shipments and made the daily follow-up with our branches easy.", "name": "Retail customer", "role": "Operations manager · Riyadh", "icon": "storefront" },
+      { "quote": "Getting a quote and booking a pickup now takes minutes instead of phone calls and emails.", "name": "E-commerce customer", "role": "Founder · Jeddah", "icon": "shopping_bag" },
+      { "quote": "Their warehousing team handles our stock and orders, so we can focus on selling.", "name": "Wholesale customer", "role": "Supply chain lead · Dammam", "icon": "inventory_2" },
+      { "quote": "Tracking with the SHP number means our customers always know where their order is.", "name": "Healthcare customer", "role": "Customer experience lead · Madinah", "icon": "medical_services" }
+    ]
+  },
+  "regions": {
+    "title": "Serving every region of the Kingdom",
+    "items": ["Riyadh", "Makkah", "Eastern Province", "Madinah", "Qassim", "Asir", "Tabuk", "Hail", "Jazan", "Najran", "Al Baha", "Northern Borders", "Al Jouf"]
+  },
+  "resources": {
+    "eyebrow": "Resources",
+    "title": "Logistics and shipping insights",
+    "all": "View all articles",
+    "read": "Explore article",
+    "team": "PT Express team",
+    "teamRole": "Logistics",
+    "items": [
+      { "cat": "E-commerce", "min": "6 min read", "title": "The evolution of 3PL for global scale-ups", "date": "Nov 2026" },
+      { "cat": "Sustainability", "min": "5 min read", "title": "Net-zero fleets: the 2030 roadmap", "date": "Oct 2026" },
+      { "cat": "Automation", "min": "7 min read", "title": "AI-driven predictive supply routing", "date": "Sep 2026" }
+    ]
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Frequently asked questions",
+    "text": "Quick answers about shipping, tracking and getting started with PT Express.",
+    "items": [
+      { "q": "What is PT Express?", "a": "PT Express is a logistics company headquartered in Riyadh. We offer road, air and ocean freight, warehousing and last-mile delivery across Saudi Arabia — all managed from one online account." },
+      { "q": "How do I get a shipping quote?", "a": "Use the instant quote box at the top of this page: choose your destination, weight and package type and you'll see the price in seconds — no account needed." },
+      { "q": "How can I track my shipment?", "a": "Every shipment gets a reference number that starts with SHP- (for example SHP-F25E3179). Enter it on the Tracking page to see its live status and full history." },
+      { "q": "Do I need an account to ship?", "a": "You can get a quote without an account. To book shipments, track them and see your history, create a free PT Express account — it only takes a few minutes." },
+      { "q": "Which cities do you deliver to?", "a": "Our hubs in Riyadh, Jeddah, Dammam and Madinah connect all major cities in the Kingdom, and our coverage grows every month." },
+      { "q": "What can I ship?", "a": "Anything from a single box to standard and Euro pallets. For oversized or special cargo, contact our team for a custom quote." },
+      { "q": "Do you offer warehousing?", "a": "Yes. We store your stock in our hubs and pick, pack and ship your orders for you." },
+      { "q": "How do I contact support?", "a": "Our team is available 24/7. Send us a message from the Contact page and we'll get back to you quickly." }
+    ]
+  },
+  "cta": {
+    "title": "Ready to move your business forward?",
+    "text": "Create your free account and book your first shipment today — no contracts, no minimums.",
+    "start": "Get started",
+    "sales": "Talk to Sales"
+  }
+}

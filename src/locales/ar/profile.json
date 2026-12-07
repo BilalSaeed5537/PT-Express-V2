@@ -1,0 +1,61 @@
+{
+  "pleaseLogin": "يرجى تسجيل الدخول لعرض ملفك الشخصي",
+  "goToLogin": "الذهاب إلى تسجيل الدخول",
+  "verifiedAccount": "حساب موثق",
+  "email": "البريد الإلكتروني",
+  "phone": "الهاتف",
+  "clientId": "رقم العميل",
+  "signOut": "تسجيل الخروج بأمان",
+  "tabs": {
+    "overview": "نظرة عامة",
+    "shipments": "الشحنات",
+    "settings": "الإعدادات",
+    "security": "الأمان"
+  },
+  "overview": {
+    "totalShipments": "إجمالي الشحنات",
+    "viewHistory": "عرض السجل",
+    "pendingQuotes": "الأسعار المعلقة",
+    "requestNew": "طلب جديد",
+    "recentActivity": "النشاط الأخير",
+    "viewJournal": "عرض السجل",
+    "justNow": "الآن",
+    "2hAgo": "منذ ساعتين",
+    "today": "اليوم",
+    "verified": "تم التحقق من الحساب",
+    "verifiedSub": "تم التحقق التلقائي أثناء التسجيل",
+    "departure": "مغادرة الشحنة SHP-F25E",
+    "departureSub": "غادرت الحزمة مركز الرياض",
+    "sessionStarted": "بدأت الجلسة",
+    "sessionSub": "تم تسجيل الدخول عبر واجهة الويب"
+  },
+  "shipments": {
+    "title": "سجل الشحنات",
+    "destination": "الوجهة",
+    "progress": "التقدم",
+    "older": "عرض المراجع القديمة",
+    "statuses": {
+      "inTransit": "في الطريق",
+      "delivered": "تم التسليم",
+      "processing": "قيد المعالجة"
+    }
+  },
+  "settings": {
+    "title": "إعدادات الملف الشخصي",
+    "fullName": "الاسم الكامل",
+    "emailAddr": "عنوان البريد الإلكتروني",
+    "phoneNum": "رقم الهاتف",
+    "language": "اللغة المفضلة",
+    "save": "حفظ التغييرات"
+  },
+  "security": {
+    "changePass": "تغيير كلمة المرور",
+    "updatePass": "تحديث كلمة المرور",
+    "currentPass": "كلمة المرور الحالية",
+    "newPass": "كلمة المرور الجديدة",
+    "passSub": "قم بتحديث كلمة المرور الخاصة بك للحفاظ على أمان حسابك",
+    "twoFactor": "المصادقة الثنائية",
+    "twoFactorSub": "أضف طبقة إضافية من الأمان إلى حسابك",
+    "enableNow": "تفعيل الآن"
+  }
+}

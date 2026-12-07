@@ -1,0 +1,162 @@
+{
+  "badge": "INSTANT BOOKING",
+  "title": "Create New",
+  "titleHighlight": "Shipment",
+  "description": "Fast, reliable, and secure shipping solutions for your business needs",
+
+  "stepper": {
+    "sender": "Sender",
+    "receiver": "Receiver",
+    "parcel": "Parcel",
+    "shipping": "Shipping",
+    "dropoff": "Drop-Off"
+  },
+
+  "sender": {
+    "title": "Sender Information",
+    "subtitle": "Enter the sender's details",
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "country": "Country",
+    "city": "City",
+    "address": "Address",
+    "placeholders": {
+      "fullName": "John Doe",
+      "email": "john@company.com",
+      "phone": "+966 XX XXX XXXX",
+      "city": "Riyadh",
+      "address": "Street address, building number, floor"
+    }
+  },
+
+  "receiver": {
+    "title": "Receiver Information",
+    "subtitle": "Enter the receiver's details",
+    "fullName": "Full Name",
+    "email": "Email",
+    "phone": "Phone Number",
+    "country": "Country",
+    "city": "City",
+    "state": "State/Region",
+    "postalCode": "Postal Code",
+    "address": "Address Line",
+    "deliveryNotes": "Delivery Notes",
+    "placeholders": {
+      "fullName": "أحمد محمد / Ahmed Mohammed",
+      "email": "ahmed@company.com",
+      "phone": "5X XXX XXXX",
+      "city": "الرياض / Riyadh",
+      "state": "Riyadh Region",
+      "postalCode": "12345",
+      "address": "شارع الملك فهد، حي العليا / King Fahd Road, Al Olaya District",
+      "deliveryNotes": "Any special delivery instructions (optional)"
+    }
+  },
+
+  "parcel": {
+    "title": "Parcel Details",
+    "subtitle": "Provide package information and dimensions",
+    "packageType": "Package Type",
+    "weight": "Weight (kg)",
+    "length": "Length (cm)",
+    "width": "Width (cm)",
+    "height": "Height (cm)",
+    "contentsDescription": "Contents Description",
+    "numberOfPieces": "Number of Pieces",
+    "placeholders": {
+      "weight": "5.0",
+      "length": "30",
+      "width": "20",
+      "height": "15",
+      "contentsDescription": "Describe the contents of your package",
+      "numberOfPieces": "1"
+    }
+  },
+
+  "shipping": {
+    "title": "Shipping Options",
+    "subtitle": "Choose delivery preferences and payment method",
+    "deliverySpeed": "Delivery Speed",
+    "paymentType": "Payment Type",
+    "codAmount": "COD Amount (SAR)",
+    "placeholders": {
+      "codAmount": "Enter amount to collect"
+    }
+  },
+
+  "dropoff": {
+    "title": "Drop-Off Details",
+    "subtitle": "Select drop-off location and date",
+    "branch": "Drop-Off Branch",
+    "date": "Drop-Off Date",
+    "placeholders": {
+      "branch": "Select a branch"
+    }
+  },
+
+  "countries": {
+    "select": "Select Country",
+    "SA": "Saudi Arabia",
+    "AE": "United Arab Emirates",
+    "KW": "Kuwait",
+    "QA": "Qatar",
+    "BH": "Bahrain",
+    "OM": "Oman"
+  },
+
+  "serviceTypes": {
+    "express": "Express Delivery (1-2 days)",
+    "standard": "Standard Delivery (3-5 days)",
+    "economy": "Economy Delivery (5-7 days)"
+  },
+
+  "packageTypes": {
+    "document": "Document",
+    "box": "Box",
+    "other": "Other"
+  },
+
+  "deliverySpeeds": {
+    "standard": "Standard (3-5 days)",
+    "express": "Express (1-2 days)"
+  },
+
+  "paymentTypes": {
+    "prepaid": "Prepaid",
+    "cod": "Cash on Delivery (COD)"
+  },
+
+  "branches": {
+    "select": "Select Branch",
+    "riyadh_main": "Riyadh - Main Branch",
+    "riyadh_north": "Riyadh - North Branch",
+    "jeddah_main": "Jeddah - Main Branch",
+    "dammam_main": "Dammam - Main Branch"
+  },
+
+  "estimatedCost": {
+    "title": "Estimated Cost",
+    "amount": "SAR 245.00",
+    "note": "Final cost will be calculated based on actual weight"
+  },
+
+  "buttons": {
+    "previous": "Previous",
+    "next": "Next",
+    "submit": "Create Shipment",
+    "submitting": "Creating..."
+  },
+
+  "required": "*",
+
+  "success": {
+    "message": "Shipment created successfully! Reference: {{referenceNumber}}"
+  },
+
+  "error": {
+    "title": "Error Creating Shipment",
+    "message": "Failed to create shipment. Please try again.",
+    "invalidPhone": "Phone number must be 9 digits starting with 5 (e.g., 501234567)"
+  }
+}

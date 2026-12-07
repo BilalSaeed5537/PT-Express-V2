@@ -1,0 +1,61 @@
+{
+  "pleaseLogin": "Please log in to view your profile",
+  "goToLogin": "Go to Login",
+  "verifiedAccount": "Verified Account",
+  "email": "Email",
+  "phone": "Phone",
+  "clientId": "Client ID",
+  "signOut": "Sign Out Securely",
+  "tabs": {
+    "overview": "Overview",
+    "shipments": "Shipments",
+    "settings": "Settings",
+    "security": "Security"
+  },
+  "overview": {
+    "totalShipments": "Total Shipments",
+    "viewHistory": "View History",
+    "pendingQuotes": "Pending Quotes",
+    "requestNew": "Request New",
+    "recentActivity": "Recent Activity",
+    "viewJournal": "View Journal",
+    "justNow": "Just now",
+    "2hAgo": "2h ago",
+    "today": "Today",
+    "verified": "Account verified",
+    "verifiedSub": "Auto-verified during registration",
+    "departure": "Shipment SHP-F25E Departure",
+    "departureSub": "Package departed Riyadh Hub",
+    "sessionStarted": "Session started",
+    "sessionSub": "Logged in via Web Interface"
+  },
+  "shipments": {
+    "title": "Shipment History",
+    "destination": "Destination",
+    "progress": "Progress",
+    "older": "Show Older Refrences",
+    "statuses": {
+      "inTransit": "In Transit",
+      "delivered": "Delivered",
+      "processing": "Processing"
+    }
+  },
+  "settings": {
+    "title": "Profile Settings",
+    "fullName": "Full Name",
+    "emailAddr": "Email Address",
+    "phoneNum": "Phone Number",
+    "language": "Preferred Language",
+    "save": "Save Changes"
+  },
+  "security": {
+    "changePass": "Change Password",
+    "updatePass": "Update Password",
+    "currentPass": "Current Password",
+    "newPass": "New Password",
+    "passSub": "Update your password to keep your account secure",
+    "twoFactor": "Two-Factor Authentication",
+    "twoFactorSub": "Add an extra layer of security to your account",
+    "enableNow": "Enable Now"
+  }
+}
